@@ -2,6 +2,10 @@
 
 A small React and Vite shopping app for browsing a sample collection, managing a persistent cart, and placing a demo order. The checkout saves the order and customer details in the browser; it does not take payment.
 
+## Live demo
+
+Open the deployed app at <https://aishwaryapj-09.github.io/ecommerce-cart-checkout/>. The source code and deployment workflow are in the [GitHub repository](https://github.com/Aishwaryapj-09/ecommerce-cart-checkout).
+
 ## Requirements
 
 - Node.js 20.19+ or 22.12+
